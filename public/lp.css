@@ -1526,3 +1526,177 @@ body { word-break: auto-phrase; overflow-wrap: break-word; }
 @media (max-width: 640px) {
   #main-content .faq-aside figcaption { font-size: .6rem; }
 }
+
+/* 2026-12-23 最初の画面と、値段・LINE・見積もりの見せ方。
+   first-view … 最初の画面（スマホは幅に合わせて伸び縮み、641px 以上は左に題・右に写真）
+   k-ledger … 本体の参考価格の表 ／ k-sum … 金額の足し方 ／ k-plans … オーダーのプラン例
+   前の指定を後ろから上書きしている。ここを消すと、前の見た目に戻る（本文も合わせて戻すこと） */
+.site-footer .footer-family{margin:4px 0 16px;padding-top:14px;border-top:1px solid #d5dee8}
+.site-footer .footer-family>p{color:inherit;font-size:.78rem;font-weight:700}
+.site-footer .footer-family nav{margin:4px 0 0}
+.fam-what{color:var(--muted);font-size:.7rem}
+.k-hero{background:#fff;color:#102c50;padding:0 0 4px}
+.k-head{padding:22px 22px 0}
+.k-hero h1{font:700 34.56px/1.16 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:-.075em;color:#102c50}
+.k-lead{margin-top:12px;color:#4e6174;font-size:13.5px;line-height:1.7}
+.k-ledger{margin:16px 20px 0;border-top:2px solid #102c50}
+.k-ledger-cap{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:9px 0 7px;border-bottom:1px solid #bbd5ed}
+.k-ledger-cap strong{font-size:13px;font-weight:700;letter-spacing:.04em}
+.k-ledger-cap small{color:#4e6174;font-size:10.5px;font-weight:400}
+.k-ledger>a:not(.k-more){display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0 7px;border-bottom:1px solid #d2e3f1;color:#102c50;text-decoration:none}
+.k-ledger>a>span{font-size:14.5px;font-weight:700}
+.k-ledger>a>b{font:700 21px/1.2 "Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.k-ledger>a>b>i{margin-left:2px;font-size:12px;font-style:normal;font-weight:700}
+.k-ledger>a>em{color:#4e6174;font-size:12.5px;font-style:normal;font-weight:700}
+.k-ledger-note{padding-top:9px;color:#4e6174;font-size:12px;line-height:1.65}
+.k-more{display:inline-block;margin-top:8px;padding:4px 0;color:#3377bb;font-size:13px;font-weight:700;text-underline-offset:4px}
+.k-app{margin:0 0 6px}
+.k-app h3{font:700 24px/1.4 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:-.035em;color:#102c50}
+.k-app-shot{display:block;width:82%;margin:14px 0 0;border:1px solid #bbd5ed;background:#fff}
+.k-app-shot img{display:block;width:100%;height:auto}
+.k-app-cap{margin-top:6px;color:#4e6174;font-size:11px}
+.k-app-text{margin-top:12px;color:#4e6174;font-size:14.4px;line-height:1.8}
+.k-plans{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.32)}
+.k-plans li{display:grid;grid-template-columns:92px 1fr;gap:13px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.32)}
+.k-plans img{display:block;width:92px;height:62px;object-fit:cover}
+.k-plans strong{display:block;color:#fff;font-size:15px;font-weight:700;line-height:1.5}
+.k-plans span{display:block;margin-top:2px;color:#d4edff;font-size:12px;line-height:1.6}
+.k-sum{margin-top:22px;padding:4px 16px 16px;border:1px solid #bbd5ed;border-top:2px solid #102c50;background:#fff}
+.k-sum-cap{padding:12px 0 9px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#102c50;border-bottom:1px solid #bbd5ed}
+.k-sum dl{margin:0}
+.k-sum dl>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #d2e3f1}
+.k-sum dt{font-size:14px;font-weight:700;color:#102c50;line-height:1.5}
+.k-sum dt small,.k-sum dd small{display:block;color:#4e6174;font-size:11px;font-weight:400}
+.k-sum dd{margin:0;text-align:right;white-space:nowrap}
+.k-sum dd b{font:700 20px/1.2 "Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-variant-numeric:tabular-nums;color:#102c50}
+.k-sum dd b i{margin-left:2px;font-size:12px;font-style:normal}
+.k-sum .k-later{color:#4e6174;font-size:12.5px}
+.k-sum .k-now{background:#f4f9fd;margin:0 -16px;padding:11px 16px}
+.k-sum .k-total{border-bottom:0;border-top:1px solid #102c50;margin-top:-1px}
+.k-sum .k-total dt{font-size:15px}
+.budget-note{border-left:0!important;border-radius:5px!important}
+.k-sum-note{padding-top:12px;color:#5b6876;font-size:12px;line-height:1.65}
+.k-hero{padding-top:18px!important;border-top:8px solid #eef4f9}
+.k-title{font:700 26px/1.4 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:-.05em;color:#102c50}
+.first-view,.first-view *{box-sizing:border-box}
+.first-view{--u:calc(100vw / 375);position:relative;width:100%;height:calc(770 * var(--u));overflow:hidden;color:#fff;background:url(assets/first-view-20261223.webp) 0 0/100% auto no-repeat,url(assets/first-view-ground-20261223.webp) 0 100%/100% auto;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
+.first-view::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,30,34,0) 61%,rgba(28,30,34,.46) 67%,rgba(28,30,34,.64) 100%)}
+.first-view-pic{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.first-view-logo{position:absolute;z-index:3;left:0;top:0;width:calc(104 * var(--u));height:calc(62 * var(--u));overflow:hidden;background:#fff}
+.first-view-logo img{display:block;width:calc(132 * var(--u));height:calc(132 * var(--u));max-width:none;margin:calc(-37 * var(--u)) 0 0 calc(-15 * var(--u))}
+.first-view-bar{display:contents}
+.first-view-menu{position:absolute;z-index:4;right:16px;top:14px}
+.first-view-menu summary{display:grid;place-content:center;gap:7px;width:46px;height:46px;border-radius:50%;background:#fff;list-style:none;cursor:pointer}
+.first-view-menu summary::-webkit-details-marker{display:none}
+.first-view-menu i{display:block;width:20px;height:1.5px;background:#222}
+.first-view-menu nav{position:absolute;top:54px;right:0;display:grid;width:min(75vw,280px);padding:8px 18px;border-radius:6px;background:#fff;box-shadow:0 10px 25px #102c5040}
+.first-view-menu nav a{padding:13px 3px;border-bottom:1px solid #e1edf7;color:#102c50;font-size:16px;font-weight:700;line-height:1.5;text-decoration:none}
+.first-view-menu nav a:last-child{border:0}
+.first-view-in{position:absolute;z-index:2;left:calc(20 * var(--u));right:calc(20 * var(--u));top:calc(457 * var(--u))}
+.first-view h1,.first-view h1 *{font-family:inherit!important;color:#fff}
+.first-view h1{margin:0;text-align:left;letter-spacing:0}
+.first-view h1 b{display:block;margin-left:-.05em;font-size:calc(42 * var(--u));font-weight:800;line-height:1.16;letter-spacing:-.01em;white-space:nowrap}
+.first-view h1 span{display:block;margin-top:calc(4 * var(--u));font-size:calc(24 * var(--u));font-weight:700;line-height:1.3;letter-spacing:.02em;white-space:nowrap}
+.first-view-sub{margin:calc(11 * var(--u)) 0 0;font-size:calc(16 * var(--u));line-height:1.5;font-weight:600;letter-spacing:.01em;color:#fff}
+.first-view-btn{margin-top:calc(16 * var(--u));height:calc(54 * var(--u));display:flex;align-items:center;justify-content:center;gap:9px;border-radius:6px;background:#0a8f55;color:#fff;font-size:calc(17 * var(--u));font-weight:700;text-decoration:none}
+.first-view-btn svg{width:1.45em;height:1.45em;flex:none}
+.first-view-note{margin:calc(9 * var(--u)) 0 0;font-size:calc(11 * var(--u));line-height:1.6;color:#fff;letter-spacing:0;font-weight:400;text-align:left}
+:root{--serif:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
+.k-hero h2,.k-app h3,main h2,main h3,main h4{font-family:var(--serif)!important;letter-spacing:-.015em!important}
+.k-app-shot{max-width:391px}
+@media (max-width:640px){
+  main h2,main .example-intro h3{letter-spacing:-.05em!important}
+  .final-cta a .button-arrow{display:none!important}
+}
+@media (min-width:641px){
+  .first-view{display:grid;grid-template-columns:minmax(420px,40%) 1fr;height:auto;min-height:min(680px,calc(100vh - 90px));background:url(assets/first-view-ground-20261223.webp) 0 0/450px auto}
+  .first-view::before{right:auto;width:max(420px,40%);background:rgba(28,30,34,.52)}
+  .first-view-pic{position:relative;grid-column:2;grid-row:1;width:auto;height:auto;clip-path:none}
+  .first-view-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+  .first-view-logo{width:150px;height:89px}
+  .first-view-logo img{width:190px;height:190px;margin:-53px 0 0 -21px}
+  .first-view-menu{right:24px;top:22px}
+  .first-view-menu summary{width:52px;height:52px}
+  .first-view-menu nav{top:60px}
+  .first-view-in{position:relative;grid-column:1;grid-row:1;left:auto;right:auto;top:auto;align-self:end;padding:130px clamp(28px,3.4vw,56px) 44px}
+  .first-view h1 b{font-size:clamp(42px,4.2vw,60px)}
+  .first-view h1 span{margin-top:6px;font-size:clamp(25px,2.5vw,36px)}
+  .k-hero{display:grid;grid-template-columns:minmax(420px,40%) minmax(0,760px);align-items:start;padding-top:52px!important;padding-bottom:36px!important}
+  .k-app{margin-top:44px!important}
+  .k-hero .k-head{padding:0 24px 0 clamp(28px,3.4vw,56px)!important}
+  .k-hero .k-title{font-size:clamp(28px,2.7vw,36px)}
+  .k-hero .k-ledger{margin:0 28px!important}
+  .first-view-sub{margin-top:18px;font-size:17px}
+  .first-view-btn{margin-top:28px;height:60px;font-size:18px;max-width:400px}
+  .first-view-note{margin-top:16px;font-size:12px}
+}
+.first-view-actions{display:grid;grid-template-columns:1.42fr 1fr;gap:calc(8 * var(--u));margin-top:calc(16 * var(--u))}
+.first-view-actions .first-view-btn{margin-top:0;font-size:calc(16 * var(--u));gap:6px}
+.first-view-price{height:calc(54 * var(--u));display:flex;align-items:center;justify-content:center;border-radius:6px;background:#fff;color:#1c1e22;font-size:calc(14.5 * var(--u));font-weight:700;text-decoration:none;white-space:nowrap}
+.first-view-after{margin:calc(9 * var(--u)) 0 0;font-size:calc(13 * var(--u));line-height:1.5;color:#fff;letter-spacing:-.02em;white-space:nowrap}
+.first-view-note{margin-top:calc(5 * var(--u))}
+@media (min-width:641px){
+  .first-view{height:auto}
+  .first-view-actions{gap:10px;margin-top:28px;max-width:430px}
+  .first-view-actions .first-view-btn,.first-view-price{height:60px;font-size:16px;max-width:none}
+  .first-view-after{margin-top:12px;font-size:14px}
+}
+.first-view-after{line-height:1.55}
+.k-app-next{margin:14px 0 0;font-size:16px}
+.k-app-next a{color:#3377bb;font-weight:700;text-underline-offset:4px}
+.m-why{margin:20px 0;padding:16px 18px;background:#fff;border-top:2px solid #102c50;border-bottom:1px solid #bbd5ed}
+.m-why strong{display:block;color:#102c50;font-size:18px}
+.m-why ul{margin:8px 0 0;padding:0;list-style:none}
+.m-why li{padding:9px 0;border-top:1px solid #d2e3f1;color:#102c50;font-size:16px;line-height:1.6}
+.section-heading>p:not(.section-number),.faq-list details p,.guide-cards details p,.glossary p,.consult-path-copy>p,.custom-closing p,.k-app-text,.contact-lead,.line-intro,.example-intro>p:not(.section-number),.budget-note p,.case-body>p,.case-mobile-desc,.final-copy>p,.k-lead,.network-story-copy>p,.faq-aside-copy>p,.service-areas>p,.service-areas ul,.service-areas li,.handoff-actor>p,.k-plans div>span{font-size:16px!important;line-height:1.75!important}
+.faq-list summary,.guide-cards summary strong,.glossary summary,.k-plans strong,.k-ledger>a>span,.k-sum dt,.text-link,.line-button span:not(.chat-icon):not(.button-arrow),.k-more,.journey-entry-note strong,.service-areas>strong,.journey-label strong,.handoff-return strong,.faq-aside-copy>a,.k-ledger>a>em,.k-sum .k-later{font-size:16px!important;line-height:1.55!important}
+.section-number,.k-sum-note,.k-ledger-note,.k-sum-cap,.k-ledger-cap strong,.k-ledger-cap small,.k-app-cap,.k-sum dt small,.k-sum dd small,.privacy-note,.privacy-note a,.responsibility-note,.custom-disclosure,.consult-caveat,.image-disclosure,.journey-disclosure,.custom-note,.technical-note,.button-note,.guide-cards summary>span,.guide-photo-legend li,.guide-feature-visual figcaption,.consult-assurance>span,.handoff-actor small,.handoff-actor-footer,.handoff-return small,.handoff-return span,.handoff-arrow>span,.handoff-atlas-title>span,.journey-entry-note>span,.journey-label p,.consult-path-number,.contact-status,.filter-chip,.carousel-controls>span,.carousel-controls output,.network-story-copy>span,.network-story-copy>small,.faq-aside-copy>span,.k-ledger i,.k-sum dd i,.final-copy>p:first-child,.case-kicker{font-size:14px!important;line-height:1.65!important}
+.image-note,.consult-image-note,.faq-aside figcaption,.case-tag{font-size:12px!important;line-height:1.5!important}
+@media (max-width:640px){
+  .k-hero .k-app{margin:34px 20px 0!important}
+}
+@media (min-width:641px){
+  .k-hero .k-head{grid-column:1;grid-row:1}
+  .k-hero .k-ledger{grid-column:2;grid-row:1/3}
+  .k-hero .k-app{grid-column:1;grid-row:2;margin:26px 24px 0 clamp(28px,3.4vw,56px)!important}
+}
+.m-why li small{display:block;color:#4e6174;font-size:14px}
+.k-ledger-cap{display:block}
+.k-ledger-cap strong,.k-ledger-cap small{display:block}
+.k-sum .k-later{font-size:14px!important}
+.k-sum dt{white-space:nowrap}
+.journey-entry-note{grid-template-columns:1fr!important;display:block!important;padding:16px 18px!important}
+.journey-entry-note strong,.journey-entry-note>span{display:block!important}
+.faq-section .faq-list summary::before{content:none!important}
+.faq-section .faq-list summary{padding-left:0!important}
+.faq-section .faq-list details>p{padding-left:0!important}
+.journey-bubble,.journey-option>span:not(.journey-option-icon),.journey-message-preview p{font-size:14px!important;line-height:1.5!important}
+.journey-option small,.journey-screen-note,.journey-message-preview>span,.journey-photo-preview figcaption,.journey-compare-images figcaption,.journey-phone-bar strong,.consult-simulator-paper li,.consult-simulator-paper small{font-size:12px!important;line-height:1.5!important}
+@media (max-width:640px){
+  .examples>.section-heading{order:1;margin-top:0}
+  .examples>.m-guide{order:2;margin:8px 0 0}
+  #main-content .final-copy .line-button{grid-template-columns:22px 1fr!important;padding:5px 8px!important}
+  #main-content .final-copy .line-button .button-arrow{display:none}
+  #main-content .final-copy .line-button span:not(.chat-icon){font-size:15px!important;white-space:nowrap}
+}
+.budget-note{background:#fff!important;border:1px solid #bbd5ed!important}
+main h2,main h3{line-height:1.45!important}
+@media (max-width:365px){
+  .k-sum{padding-left:12px;padding-right:12px}
+  .k-sum .k-now{margin:0 -12px;padding:11px 12px}
+  .k-sum dl>div{gap:6px}
+  .k-sum dt{font-size:14.5px!important}
+  .k-sum .k-later{font-size:13px!important}
+  .k-sum .k-total dt{letter-spacing:-.03em}
+  .text-link,.faq-aside-copy>a{font-size:14px!important;white-space:nowrap}
+  .image-note,.faq-aside figcaption{font-size:11px!important}
+  .case-image .image-note{white-space:nowrap;padding-left:6px;padding-right:6px}
+}
+@media (max-width:365px){
+  .k-sum dd b{font-size:17px}
+  .k-sum .k-now dt small,.k-sum .k-now dd small{font-size:13px!important}
+}
+.m-why small{text-wrap:balance;word-break:auto-phrase}
+.k-plan-pic{display:block}
+.k-plans .text-link{display:inline-block;margin-top:0;padding:8px 0 6px;color:#fff;min-height:0;line-height:1.5;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;border:0}
+.k-plans .text-link span{display:inline;margin:0;color:inherit;font-size:inherit}

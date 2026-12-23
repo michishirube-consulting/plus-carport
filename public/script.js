@@ -1,5 +1,5 @@
 const stickyCta = document.querySelector(".sticky-cta");
-const heroAction = document.querySelector(".hero-action-card");
+const heroAction = document.querySelector(".first-view-actions");
 const consultSection = document.querySelector("#line-consult");
 const finalCtaSection = document.querySelector(".final-cta");
 const contactLink = document.querySelector("#line-contact");
@@ -94,7 +94,7 @@ document.querySelectorAll("[data-controls-for]").forEach((controls) => {
   window.addEventListener("resize", refresh);
   refresh();
 });
-const mobileMenu = document.querySelector(".mobile-menu");
+const mobileMenu = document.querySelector(".first-view-menu");
 mobileMenu?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => { mobileMenu.open = false; });
 });
