@@ -22,6 +22,16 @@
 - 見出し・ボタン・短い説明文には、文節の切れ目に改行候補の `<wbr>` を入れています（iPhone の Safari で「聞かせてくださ／い。」のような改行を防ぐため）。文言を変えたら `tools/add-wbr.py` を実行し直してください。
 - 11枚あった CSS は読み込み順どおり `public/lp.css` 1枚にまとめ、どの要素にも当たらない指定を除きました。写真は WebP に変え（`hero-editorial-fidelity.jpg` だけは OGP 用に JPG を残す）、使っていない画像を削除しました。ユーザー提供の参考画像は `design/` にあります。
 
+2026-12-23：最初の画面と、値段・LINE・見積もりの見せ方を組み直しました。LINE の行き先・SNS 別の入口・検索向けの設定は変えていません。
+
+- 最初の画面は、写真の上に題と2つのボタン（「LINEで無料相談」「本体価格を調べる」）を置く形です。画像は `public/assets/first-view-20261223.webp`（既存の `final-lifestyle-120.webp` をスマホ用に切り出し、下を舗装の柄で伸ばしたもの）と `first-view-ground-20261223.webp` です。新しく生成した画像はありません。
+- 右上のメニューは `.first-view-menu`、下に付いてくるボタンが出る位置の基準は `.first-view-actions` です。クラス名を変えるときは `public/script.js` も直してください。
+- 本体の参考価格（税込）の表は、価格シミュレーターの表示（2026-12-22）を写したものです。**シミュレーターの価格を変えたら、`public/index.html` の表（`.k-ledger`）・足し算の表（`.k-sum`）・画面の写真（`consult-screen-price-20261222.webp`）と日付も直してください。**
+- 「停めやすさ」の3つの章を1つにまとめ、確認の項目は開閉式にしました。オーダーの4つのプラン例は一覧にし、それぞれの相談リンク（`plan` 付き）は残しています。
+- LINE に進むボタンの言葉は「LINEで無料相談」、価格シミュレーターは「本体価格を調べる」にそろえました。
+- 追加した見た目は `public/lp.css` の最後の「2026-12-23」の部分です。使わなくなった画像（`estimate-editorial-120b.webp`・`parking-plan-photo-120b.webp`・`prepurchase-checks-reference-20260924.webp`）は残してあります。
+- 改行候補の `<wbr>` は、新しい文言には手で入れました。
+
 ## GitHub Pagesで公開する
 
 既存リポジトリの`main`へプッシュすると、`.github/workflows/pages.yml`が`public/`をGitHub Pagesへ配信します。新しいリポジトリの作成やPages設定のやり直しは不要です。変更前後は[引継ぎメモ](HANDOFF.md)の確認事項に沿って、特にスマホ表示・LINEリンク・計測を点検してください。GitHubの**Actions**で`Deploy Plus Carport to GitHub Pages`の結果を確認します。
